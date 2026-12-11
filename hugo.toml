@@ -1,5 +1,5 @@
 baseURL = "https://www.insignificantgamer.blog/"
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Insignificant Gamer'
 theme = 'rusty-typewriter'
 
@@ -14,6 +14,9 @@ theme = 'rusty-typewriter'
   sidePane = true
   countPageItems = 20
   searchPath = 'search'
+
+[params.postfilter]
+tags = ['video-games', 'ramblings', 'apocalypse-ttrpg']
 
 [params.rtwt.home]
   showBio = true
@@ -48,79 +51,29 @@ pageRef = '/posts'
 weight = 2
 
 [[menus.main]]
-name = 'All Posts'
-parent = 'Posts'
-url = '/posts'
-weight = 1
-
-[[menus.main]]
-name = 'Video Games'
-parent = 'Posts'
-url = '/tags/video-games'
-weight = 2
-
-[[menus.main]]
-name = 'Ramblings'
-parent = 'Posts'
-url = '/tags/ramblings'
+name = 'Tags'
+pageRef = '/tags'
 weight = 3
 
 [[menus.main]]
-name = 'Apocalypse TTRPG'
-parent = 'Posts'
-url = '/tags/apocalypse-ttrpg'
-weight = 4
-
-[[menus.main]]
-name = 'Tags'
-parent = 'Posts'
-url = '/tags'
-weight = 5
-
-# [[menus.main]]
-# name = 'Tags'
-# url = '/tags'
-# weight = 3
-
-[[menus.main]]
-name = 'About Me'
-pageRef = '/about-me'
-weight = 4
-
-[[menus.main]]
-name = 'Fellow Writers'
-pageRef = '/fellow-writers'
-weight = 5
-
-# Parent menu item for "My Projects" dropdown
-[[menus.main]]
-name = 'My Projects'
-identifier = 'projects'
-weight = 6
-
-# Child menu items under "My Projects"
-[[menus.main]]
 name = 'Media'
-parent = 'projects'
 pageRef = '/media'
-weight = 1
-
-#[[menus.main]]
-#name = 'Tabletop'
-#parent = 'projects'
-#pageRef = '/tabletop'
-#weight = 2
+weight = 4
 
 [[menus.main]]
 name = 'Mods'
-parent = 'projects'
 pageRef = '/mods'
-weight = 3
+weight = 5
 
 [[menus.main]]
-name = 'Subscribe'
-pageRef = '/newsletter'
-weight = 7
+name = 'About'
+pageRef = '/about-me'
+weight = 6
+
+# [[menus.main]]
+# name = 'Subscribe'
+# pageRef = '/newsletter'
+# weight = 7
 
 # Build search index
 [outputFormats]

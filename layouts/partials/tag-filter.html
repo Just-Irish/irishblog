@@ -1,0 +1,14 @@
+{{- $page := . -}}
+{{- $all := site.GetPage "/posts" -}}
+{{- with site.Params.postfilter.tags -}}
+<nav class="tag-filter" aria-label="Filter posts by topic">
+  {{- with $all }}
+  <a href="{{ .RelPermalink }}"{{ if eq $page.RelPermalink .RelPermalink }} class="active" aria-current="page"{{ end }}>All</a>
+  {{- end }}
+  {{- range . }}
+    {{- with site.GetPage (printf "/tags/%s" .) }}
+  <a href="{{ .RelPermalink }}"{{ if eq $page.RelPermalink .RelPermalink }} class="active" aria-current="page"{{ end }}>{{ partial "title.html" . }}</a>
+    {{- end }}
+  {{- end }}
+</nav>
+{{- end -}}
