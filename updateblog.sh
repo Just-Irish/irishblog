@@ -35,7 +35,7 @@ fi
 
 # Step 3: Build the Hugo site
 echo "Building the Hugo site..."
-if ! hugo; then
+if ! hugo --cleanDestinationDir; then
     echo "Hugo build failed."
     exit 1
 fi

@@ -1,22 +1,21 @@
 ---
 title: "What is Minecraft to People"
 date: 2024-10-12
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "what-is-minecraft-to-people"
 draft: false
 featured: false
-tags: ["opinion", "critique", "video-games", "minecraft", "all-posts"]
+tags: ["anecdotes", "games", "minecraft", "all-posts"]
 topics: ["minecraft"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "After revisiting Minecraft once again I had some thoughts about the growth and major changes that Minecraft had over the years that, in my opinion, were to the detriment to the game."
-#cover:
-#  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+cover:
+  image: "/images/mc-header-thumb.webp"
+  thumb: "/images/mc-header-thumb.webp"
 ---
 
-![A funny calf riding a cow, very much unamused. Modded 1.20.1](/images/mc-header-thumb.webp)
+![](/images/mc-header-thumb.webp)
 
 Minecraft is one of those games we've all grown up either playing or hearing about. It's been a staple in both Gen Z's and Millennial's diet whether they've known or not as the influences are everywhere. Someone somewhere in your life plays Minecraft, watches their favorite streamer or YouTuber play it, owns toys or Funko Pops, or is eager to see the new Minecraft film.
 

@@ -1,22 +1,21 @@
 ---
 title: "Are New Developers Caught in the Crosshairs of Today's Gamers?"
 date: 2025-06-17
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "are-new-developers-caught-in-the-crosshairs-of-todays-gamers"
 draft: false
 featured: true
 tags: ["anecdotes", "games", "all-posts"]
-topics: ["games"]
+topics: ["anecdotes"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "Watching news about the developer Build a Rocket Boy about their apparently horrible game MindsEye got me wondering if us gamers have become too damn critical... No, no we haven't."
 cover:
   image: "/images/meye-header.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+  thumb: "/images/meye-header.webp"
 ---
 
-![Alt Text](/images/meye-header.webp)
+![](/images/meye-header.webp)
 
 For quite a few years now video games have been on a downward spiral. The shareholders and upper management have been pushing for their next payday and the developers have been pushing product after product seemingly with the same enthusiasm as an ant within its colony only to be cast aside when there's no more use for them. The inevitable outcome is a game delivered unimaginative, spiritless, and more than likely broken; all the while it was touted by journalists and trailers at conventions as the "next big thing". So, ultimately, you're handed a shit-sandwich sprinkled with gold flakes sourced from someone's expelled detritus after a night of consuming Goldschläger. But hey, the bread looks good; that's all that matters, right? 
 

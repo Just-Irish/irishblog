@@ -9,7 +9,7 @@ build:
 
 # About Me
 
-Hey, I'm Just_Irish (or Sean in the real world) and welcome to my humble little space in the absolute vastness that is the internet.
+Hey, I'm Sean (or Just_Irish on the interwebs) and welcome to my humble little space in the absolute vastness that is the internet.
 
 I grew up in the early '90s, my first console being the awesome [JVC X'Eye](https://sega.fandom.com/wiki/X'Eye) - a Sega Genesis created through a partnership between JVC and Sega - and the first game that I can remember on that console was my beloved [Dune: Battle for Arrakis](https://en.wikipedia.org/wiki/Dune_II).
 
@@ -23,18 +23,21 @@ In this little recessed corner that I can call my own, my aim is to write about 
 - Create mods for games like [Vintage Story](https://www.vintagestory.at/) and [Avorion](https://store.steampowered.com/app/445220/Avorion/)
 - Dabble, tinker and Distrohop more than a person should
 
-## My Setup
-
-- **OS:** Linux, [EndeavourOS](https://endeavouros.com/) (Arch-based)
 - **Current Projects:**
     - Writing for the blog
-    - Creating a TTRPG using the Basic Role Playing system (i.e. Call of Cthulu)
+    - Vegging out
     - Attempting to actually complete a video game
+    - LARPing a crappy prepper
+    
+## My Setup
+
+- **OS:** Linux, [CachyOS](https://cachyos.org/) (Arch-based)
+
 - **Computer Hardware:**
-    -   CPU: [AMD Ryzen 9 5900X](https://www.amazon.com/dp/B08164VTWH)
-    -   GPU: [PowerColor Red Devil AMD Radeon RX 6900 XT](https://www.amazon.com/dp/B08Q2R71CS)
-    -   Motherboard: [Gigabyte x570 AORUS Elite](https://www.amazon.com/dp/B07SVRZGMX)
-    -   RAM: [G.Skill Trident Z Neo Series 2x32GB](https://www.amazon.com/dp/B08MFMXVQL)
+    - CPU: [AMD Ryzen 9 5900X](https://www.amazon.com/dp/B08164VTWH)
+    - GPU: [Sapphire Pulse AMD Radeon RX 9070 XT](https://www.amazon.com/dp/B0DTHMPWFR)
+    - Motherboard: [Gigabyte x570 AORUS Elite](https://www.amazon.com/dp/B07SVRZGMX)
+    - RAM: [G.Skill Trident Z Neo Series 2x32GB](https://www.amazon.com/dp/B08MFMXVQL)
 
 ## Website History
 

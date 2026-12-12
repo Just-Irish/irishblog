@@ -1,19 +1,18 @@
 ---
 title: "Modernity is Safe, but Very Boring"
 date: 2024-11-07
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "modernity-is-safe-but-very-boring"
 draft: false
 featured: false
-tags: ["ramblings", "random", "deep-thoughts", "all-posts"]
-topics: ["deep-thoughts"]
+tags: ["anecdotes", "all-posts"]
+topics: ["anecdotes"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "I cover the things that I see and witness over time that seem to change from having its own identity to one that is almost unmistakably the same as another."
 #cover:
 #  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+#  thumb: "/images/fw-drone-thumb.webp"
 ---
 
 **Edit** *I published this before it was ready. Sleep deprivation convinced me I said all that I needed to when really I expounded very little. Anyways, here it is corrected and in its entirity.*

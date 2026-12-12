@@ -1,19 +1,18 @@
 ---
 title: "Out of Time or Just Getting Old"
 date: 2024-10-30
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "out-of-time-or-just-getting-old"
 draft: false
 featured: false
-tags: ["ramblings", "random", "deep-thoughts", "all-posts"]
-topics: ["deep-thoughts"]
+tags: ["anecdotes", "all-posts"]
+topics: ["anecdotes"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "I briefly cover some thoughts of mine about hobbies and its association with aging."
 #cover:
 #  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+#  thumb: "Cover image description"
 ---
 
 When I turned 16 in 2008 I was quite excited. I was looking forward to all the new opportunities that would be opening up to me. A week before my birthday I started putting in job applications around town, because I *needed* some goof-off money. And fuel to get around, of course. A grocery store took me in and I started accumulating new friends and that ever-so-sought-after dollar. It wasn't long before I finally went out and got myself an Xbox 360 and, shortly after, a router so I could start gaming with my newfound friends.

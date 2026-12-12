@@ -1,22 +1,21 @@
 ---
 title: "Before You Buy- Mechwarrior 5 Clans"
 date: 2024-10-20
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "before-you-buy-mechwarrior-5-clans"
 draft: false
 featured: false
-tags: ["initial-review", "gaming", "video-games", "mechwarrior", "battletech", "all-posts"]
-topics: ["mechwarrior"]
+tags: ["games", "reviews", "mechwarrior", "battletech", "all-posts"]
+topics: ["reviews"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "A quick and dirty rundown of Mechwarrior 5: Clans after its intial release; not eloquent nor professional in the slightest."
-#cover:
-#  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+cover:
+  image: "/images/fw-drone-thumb.webp"
+  thumb: "/images/fw-drone-thumb.webp"
 ---
 
-![Alt Text](/images/mw-header.webp)
+![](/images/mw-header.webp)
 
 **Edit** *I have since beat the game in it's entirety. For a very brief critique of the game, see the last paragraph in this article.*
 

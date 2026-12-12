@@ -1,7 +1,7 @@
 ---
-title: "Fellow Writers and Gaming Blogs"
+title: "Blogs and Gaming Resources"
 date: 2025-11-22
-slug: "fellow-writers"
+slug: "blogs-and-resources"
 type: "blank"
 build:
   list: never

@@ -1,31 +1,30 @@
 ---
 title: "I Hate AI, but Kind of Love It"
 date: 2025-11-23
-lastmod: 2025-12-09
+lastmod: 2026-12-12
 slug: "i-hate-ai-but-kind-of-love-it"
 draft: false
 featured: true
-tags: ["ramblings", "random", "observations", "AI", "all-posts"]
-topics: ["ramblings"]
+tags: ["anecdotes", "all-posts"]
+topics: ["anecdotes"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "I break down my love/hate relationship with AI and how people just suck."
-cover:
-  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+#cover:
+#  image: "/images/fw-drone-thumb.webp"
+#  thumb: ""
 ---
 
 
-No, no, not in the sense that you are thinking - creep. I'm sorry, some of you weirdos out there are so far removed from normal societal behaviors that normal people not wanting to interact with you is wholly deserving. It's like watching a meth addict try to be normal in society - they can't - and they've done that to themselves. Just like you weirdies marrying the AI on your damn phone... I can't begin to comprehend the mental process. This is not my declaration of war against you, not at all; I'll be your friend, I'm just going to let you know you're really fucking weird and that it is wrong and that I'm slightly uncomfortable.
+No, no, not in the sense that you are thinking - creep. I'm sorry, some of you weirdos out there are so far removed from normal societal behaviors that normal people not wanting to interact with you is wholly deserving. It's like watching a meth addict try to be normal in society - they can't - and they've done that to themselves. Just like you weirdies marrying the AI on your damn phone... I can't begin to comprehend the mental process. This is not my declaration of war against you, not at all; I'll be your friend, I'm just going to let you know you're really fucking weird, that it is wrong, and that I'm slightly uncomfortable.
 
 Well, enough with that tangent.
 
 ### What I've Used AI For
 
-I've been using AI quite extensively as of late to assist me with many things. For instance, this blog. Not being fluent in html or understanding Hugo - which is what this blog is - was impedeing me from fleshing out the site the way I wanted it. So, I used Claude to help me fill in the blanks. Now I have a blog that is almost as minimal as a painted stone... If I wanted an unpainted stone for a blog I'd probably have chosen [bearblog.dev](https://bearblog.dev/) or [mataroa.blog](https://mataroa.blog/); WYSIWYG. Honestly perfectly simple and more sites should be like those.
+I've been using AI quite extensively as of late to assist me with many things. For instance, this blog. Not being fluent in html or understanding Hugo - which is what this blog is - was impedeing me from fleshing out the site the way I wanted it. So, I used Claude to help me fill in the blanks. Now I have a blog that is almost as minimal as a painted stone... If I wanted an unpainted stone for a blog I'd probably have chosen [bearblog.dev](https://bearblog.dev/) or [mataroa.blog](https://mataroa.blog/); WYSIWYG. Honestly, perfectly simple and more sites should be like those.
 
-So the AI Claude helped me design this blog to my liking, and I also used it for my [Vintage Story mod](https://www.insignificantgamer.blog/my-mods/). There was **absolutely no way in hell** I'd be able to create it by myself. I don't know any C# (pronounced C-sharp, if you're unaware), which is approximately 95% of the mod, but there was Claude who *does* know all of this and, with some ideas written down, away Claude went! It... it took me so long to actually finish the mod, though. Claude was running around with outdated information on Vintage Story, so there were some major hiccups needing circumventing, and also lots of trial and error. Now, if I just knew C# it's possible I'd have figured out the issues quicker, but that's up for debate.
+So the AI Claude helped me design this blog to my liking, and I also used it for my [Vintage Story mod](https://www.insignificantgamer.blog/mods/). There was **absolutely no way in hell** I'd be able to create it by myself. I don't know any C# (pronounced C-sharp, if you're unaware), which is approximately 95% of the mod, but there was Claude who *does* know all of this and, with some ideas written down, away Claude went! It... it took me so long to actually finish the mod, though. Claude was running around with outdated information on Vintage Story, so there were some major hiccups needing circumventing, and also lots of trial and error. Now, if I just knew C# it's possible I'd have figured out the issues quicker, but that's up for debate.
 
 Then I have all my ideas for my tabletop campaign I want to run. That's where ChatGPT came in. All these ideas, but no idea where to start and how to flesh out the information. So I started by making key features, facts, and people in my world and, as I started to do that, new ideas would be born. Then I'd hit send and ChatGPT would respond with, "Oh my, you're just so freaking amazing, these ideas are **SO** amazing, blah, blah, blah." ChatGPT is such an annoying kissass...
 

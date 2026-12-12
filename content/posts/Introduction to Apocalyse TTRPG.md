@@ -1,11 +1,11 @@
 ---
 title: "Introduction to my TTRPG Campaign"
 date: 2025-12-11
-lastmod: 2025-12-11
+lastmod: 2026-12-12
 slug: "introduction-to-my-ttrpg-campaign"
 draft: false
 featured: false
-tags: ["apocalypse-ttrpg", "lore"]
+tags: ["tabletop", "apocalypse-ttrpg", "all-posts"]
 topics: ["apocalypse-ttrpg"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
@@ -16,7 +16,7 @@ cover:
 ---
 
 <p style="text-align: center;">
-  <img src="/images/ttrpg-penitent-guard-sigil-scaled.png" alt="Alt Text" style="max-width: 100%; height: auto;">
+  <img src="/images/ttrpg-penitent-guard-sigil-scaled.png" alt="" style="max-width: 100%; height: auto;">
 </p>
 
 ## Our Forever War; A Collection of Journals and First-hand Accounts of the Start of the Apocalypse
