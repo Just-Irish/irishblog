@@ -8,8 +8,16 @@
     <language>en-us</language>
     <managingEditor>justirish.insignificant@proton.me (Sean R.)</managingEditor>
     <webMaster>justirish.insignificant@proton.me (Sean R.)</webMaster>
-    <lastBuildDate>Tue, 09 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.insignificantgamer.blog/tags/anecdotes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>I Hate AI, but Kind of Love It</title>
+      <link>https://www.insignificantgamer.blog/posts/i-hate-ai-but-kind-of-love-it/</link>
+      <pubDate>Sun, 23 Nov 2025 00:00:00 +0000</pubDate>
+      <author>justirish.insignificant@proton.me (Sean R.)</author>
+      <guid>https://www.insignificantgamer.blog/posts/i-hate-ai-but-kind-of-love-it/</guid>
+      <description>I break down my love/hate relationship with AI and how people just suck.</description>
+    </item>
     <item>
       <title>Are New Developers Caught in the Crosshairs of Today&#39;s Gamers?</title>
       <link>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</link>
@@ -19,6 +27,32 @@
       <media:thumbnail url="https://www.insignificantgamer.blog/images/meye-header.webp" />
       <enclosure url="https://www.insignificantgamer.blog/images/meye-header.webp" length="0" type="image/webp" />
       <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/meye-header.webp&#34; alt=&#34;Are New Developers Caught in the Crosshairs of Today&amp;#39;s Gamers?&#34;&gt;&lt;/p&gt;Watching news about the developer Build a Rocket Boy about their apparently horrible game MindsEye got me wondering if us gamers have become too damn critical&amp;hellip; No, no we haven&amp;rsquo;t.</description>
+    </item>
+    <item>
+      <title>Modernity is Safe, but Very Boring</title>
+      <link>https://www.insignificantgamer.blog/posts/modernity-is-safe-but-very-boring/</link>
+      <pubDate>Thu, 07 Nov 2024 00:00:00 +0000</pubDate>
+      <author>justirish.insignificant@proton.me (Sean R.)</author>
+      <guid>https://www.insignificantgamer.blog/posts/modernity-is-safe-but-very-boring/</guid>
+      <description>I cover the things that I see and witness over time that seem to change from having its own identity to one that is almost unmistakably the same as another.</description>
+    </item>
+    <item>
+      <title>Out of Time or Just Getting Old</title>
+      <link>https://www.insignificantgamer.blog/posts/out-of-time-or-just-getting-old/</link>
+      <pubDate>Wed, 30 Oct 2024 00:00:00 +0000</pubDate>
+      <author>justirish.insignificant@proton.me (Sean R.)</author>
+      <guid>https://www.insignificantgamer.blog/posts/out-of-time-or-just-getting-old/</guid>
+      <description>I briefly cover some thoughts of mine about hobbies and its association with aging.</description>
+    </item>
+    <item>
+      <title>What is Minecraft to People</title>
+      <link>https://www.insignificantgamer.blog/posts/what-is-minecraft-to-people/</link>
+      <pubDate>Sat, 12 Oct 2024 00:00:00 +0000</pubDate>
+      <author>justirish.insignificant@proton.me (Sean R.)</author>
+      <guid>https://www.insignificantgamer.blog/posts/what-is-minecraft-to-people/</guid>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/mc-header-thumb.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/mc-header-thumb.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/mc-header-thumb.webp&#34; alt=&#34;What is Minecraft to People&#34;&gt;&lt;/p&gt;After revisiting Minecraft once again I had some thoughts about the growth and major changes that Minecraft had over the years that, in my opinion, were to the detriment to the game.</description>
     </item>
   </channel>
 </rss>

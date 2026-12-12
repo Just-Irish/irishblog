@@ -8,7 +8,7 @@
     <language>en-us</language>
     <managingEditor>justirish.insignificant@proton.me (Sean R.)</managingEditor>
     <webMaster>justirish.insignificant@proton.me (Sean R.)</webMaster>
-    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.insignificantgamer.blog/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Introduction to my TTRPG Campaign</title>
@@ -36,9 +36,7 @@
       <pubDate>Sun, 23 Nov 2025 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/i-hate-ai-but-kind-of-love-it/</guid>
-      <media:thumbnail url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" />
-      <enclosure url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" length="0" type="image/webp" />
-      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/fw-drone-thumb.webp&#34; alt=&#34;I Hate AI, but Kind of Love It&#34;&gt;&lt;/p&gt;I break down my love/hate relationship with AI and how people just suck.</description>
+      <description>I break down my love/hate relationship with AI and how people just suck.</description>
     </item>
     <item>
       <title>Are New Developers Caught in the Crosshairs of Today&#39;s Gamers?</title>
@@ -56,7 +54,9 @@
       <pubDate>Sun, 15 Dec 2024 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/final-space-a-rough-gem-in-a-sea-of-mediocrity/</guid>
-      <description>After finishing the series I had to come share my thoughts and criticisms of a fantastic show that I believe more people need to see.</description>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/fw-drone-thumb.webp&#34; alt=&#34;Final Space- A Rough Gem in a Sea of Mediocrity&#34;&gt;&lt;/p&gt;After finishing the series I had to come share my thoughts and criticisms of a fantastic show that I believe more people need to see.</description>
     </item>
     <item>
       <title>Modernity is Safe, but Very Boring</title>
@@ -80,7 +80,9 @@
       <pubDate>Sun, 20 Oct 2024 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/before-you-buy-mechwarrior-5-clans/</guid>
-      <description>A quick and dirty rundown of Mechwarrior 5: Clans after its intial release; not eloquent nor professional in the slightest.</description>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/fw-drone-thumb.webp&#34; alt=&#34;Before You Buy- Mechwarrior 5 Clans&#34;&gt;&lt;/p&gt;A quick and dirty rundown of Mechwarrior 5: Clans after its intial release; not eloquent nor professional in the slightest.</description>
     </item>
     <item>
       <title>What is Minecraft to People</title>
@@ -88,7 +90,9 @@
       <pubDate>Sat, 12 Oct 2024 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/what-is-minecraft-to-people/</guid>
-      <description>After revisiting Minecraft once again I had some thoughts about the growth and major changes that Minecraft had over the years that, in my opinion, were to the detriment to the game.</description>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/mc-header-thumb.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/mc-header-thumb.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/mc-header-thumb.webp&#34; alt=&#34;What is Minecraft to People&#34;&gt;&lt;/p&gt;After revisiting Minecraft once again I had some thoughts about the growth and major changes that Minecraft had over the years that, in my opinion, were to the detriment to the game.</description>
     </item>
     <item>
       <title>Before You Buy- The Forever Winter</title>
@@ -96,7 +100,9 @@
       <pubDate>Sun, 06 Oct 2024 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/before-you-buy-the-forever-winter/</guid>
-      <description>A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest.</description>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/fw-drone-thumb.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/fw-drone-thumb.webp&#34; alt=&#34;Before You Buy- The Forever Winter&#34;&gt;&lt;/p&gt;A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest.</description>
     </item>
   </channel>
 </rss>
