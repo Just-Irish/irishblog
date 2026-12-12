@@ -1,28 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Anecdotes on Insignificant Gamer</title>
-		<link>https://www.insignificantgamer.blog/tags/anecdotes/</link>
-		<description>Recent content in Anecdotes on Insignificant Gamer</description>
-		<generator>Hugo</generator>
-		<language>en-us</language>
-		
-			<managingEditor>justirish.insignificant@proton.me (Sean R.)</managingEditor>
-		
-		
-			<webMaster>justirish.insignificant@proton.me (Sean R.)</webMaster>
-		
-		
-		
-			<lastBuildDate>Tue, 09 Dec 2025 00:00:00 +0000</lastBuildDate>
-		
-			<atom:link href="https://www.insignificantgamer.blog/tags/anecdotes/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Are New Developers Caught in the Crosshairs of Today&#39;s Gamers?</title>
-				<link>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</link>
-				<pubDate>Tue, 17 Jun 2025 00:00:00 +0000</pubDate><author>justirish.insignificant@proton.me (Sean R.)</author>
-				<guid>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</guid>
-				<description>Watching news about the developer Build a Rocket Boy about their apparently horrible game MindsEye got me wondering if us gamers have become too damn critical&amp;hellip; No, no we haven&amp;rsquo;t.</description>
-			</item>
-	</channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Anecdotes on Insignificant Gamer</title>
+    <link>https://www.insignificantgamer.blog/tags/anecdotes/</link>
+    <description>Recent content in Anecdotes on Insignificant Gamer</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <managingEditor>justirish.insignificant@proton.me (Sean R.)</managingEditor>
+    <webMaster>justirish.insignificant@proton.me (Sean R.)</webMaster>
+    <lastBuildDate>Tue, 09 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.insignificantgamer.blog/tags/anecdotes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Are New Developers Caught in the Crosshairs of Today&#39;s Gamers?</title>
+      <link>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</link>
+      <pubDate>Tue, 17 Jun 2025 00:00:00 +0000</pubDate>
+      <author>justirish.insignificant@proton.me (Sean R.)</author>
+      <guid>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</guid>
+      <media:thumbnail url="https://www.insignificantgamer.blog/images/meye-header.webp" />
+      <enclosure url="https://www.insignificantgamer.blog/images/meye-header.webp" length="0" type="image/webp" />
+      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/meye-header.webp&#34; alt=&#34;Are New Developers Caught in the Crosshairs of Today&amp;#39;s Gamers?&#34;&gt;&lt;/p&gt;Watching news about the developer Build a Rocket Boy about their apparently horrible game MindsEye got me wondering if us gamers have become too damn critical&amp;hellip; No, no we haven&amp;rsquo;t.</description>
+    </item>
+  </channel>
 </rss>
