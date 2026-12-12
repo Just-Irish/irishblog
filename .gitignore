@@ -1,4 +1,4 @@
 .*.kate-swp
-.*.kate-swp
 .hugo_build.lock
+.vscode/
 *.backup
