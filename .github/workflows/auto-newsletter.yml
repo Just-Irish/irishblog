@@ -48,6 +48,12 @@ jobs:
               continue
             fi
 
+            # Skip drafts
+            if grep -m 1 -Eq '^draft: *true' "$file"; then
+              echo "⏭️  Skipping draft: $file"
+              continue
+            fi
+
             TITLE=$(grep -m 1 '^title:' "$file" | sed 's/^title: *//; s/^"//; s/"$//')
             DATE=$(grep -m 1 '^date:' "$file" | sed 's/^date: *//')
             # Try to get slug from frontmatter, fallback to filename

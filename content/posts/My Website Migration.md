@@ -10,10 +10,9 @@ topics: ["website"]
 author: "Sean R."
 # description: ""
 summary: "A simple explanation for my new wesite."
-#cover:
-#  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+cover:
+  image: "/images/ji_logo_thumb.webp"
+  thumb: "/images/ji_logo_thumb.webp"
 ---
 
 ![Alt Text](/images/ji_cropped_ellipse_scaled.webp)

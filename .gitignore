@@ -1,2 +1,4 @@
 .*.kate-swp
 .*.kate-swp
+.hugo_build.lock
+*.backup

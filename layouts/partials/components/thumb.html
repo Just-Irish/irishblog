@@ -1,0 +1,5 @@
+{{- with .Params.cover }}{{ with (.thumb | default .image) }}
+<a class="post-thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">
+  <img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async" width="120" height="80">
+</a>
+{{- end }}{{ end -}}

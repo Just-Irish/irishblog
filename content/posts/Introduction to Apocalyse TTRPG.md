@@ -10,10 +10,9 @@ topics: ["apocalypse-ttrpg"]
 author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "Lore and introduction to the tabletop game I am working on."
-#cover:
-#  image: "/images/fw-drone-thumb.webp"
-#  alt: "Cover image description"
-#  caption: "Image caption"
+cover:
+  image: "/images/ttrpg-penitent-guard-sigil-thumb.webp"
+  thumb: "/images/ttrpg-penitent-guard-sigil-thumb.webp"
 ---
 
 <p style="text-align: center;">

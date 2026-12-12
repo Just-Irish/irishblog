@@ -1,18 +1,11 @@
 /* Side-by-Side Layout for Mods Page */
 
 :root:root {
-  --font-family-main: "Helvetica Neue", "Open Sans", sans-serif;
-  --font-weight-main: 500;
-  --font-family-content: "Helvetica Neue", "Open Sans", sans-serif;
-  --font-weight-content: 500;
-  --font-family-summary: "Helvetica Neue", "Open Sans", sans-serif;
-  --font-weight-summary: 500;
+  --font-family-main: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-content: var(--font-family-main);
+  --font-family-summary: var(--font-family-main);
 }
-code, pre, kbd, samp { font-family: "Ubuntu Mono", "Fira Mono", monospace; }
-main h2, main h3, main h4, main h5, main h6 {
-  font-family: "Open Sans", "Fira Sans", sans-serif !important;
-  font-weight: 600 !important;
-}
+code, pre, kbd, samp { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
 
 @media (max-width: 768px) {
   html body div#nav-menu {
@@ -123,4 +116,39 @@ html:root[color-scheme^='dark'] {
   .mod-item img {
     width: 100%;
   }
+}
+
+/* thumbnails in post lists */
+main#main-content .list-item {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+main#main-content .flat-list-item .list-item { margin-bottom: 0; }
+main#main-content .list-item:not(:has(.post-thumb)) { grid-template-columns: minmax(0, 1fr); }
+main#main-content .post-thumb img {
+  width: 120px; height: 80px; object-fit: cover; margin: 0; display: block; border-radius: .5rem;
+}
+main#main-content .list-item .item-heading,
+main#main-content .list-item .list-group-heading {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: baseline;
+}
+main#main-content .list-item time { white-space: nowrap; }
+
+/* the theme styles these only as direct children of .flat-list-item, which my wrapper broke */
+main#main-content .flat-list-item .list-item-body > small {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+main#main-content .flat-list-item .list-item-body > small > p {
+  font-family: var(--font-family-summary); font-weight: var(--font-weight-summary); margin: .25rem 0;
+}
+
+@media (max-width: 768px) {
+  main#main-content .list-item { grid-template-columns: 88px minmax(0, 1fr); gap: .75rem; }
+  main#main-content .list-item:not(:has(.post-thumb)) { grid-template-columns: minmax(0, 1fr); }
+  main#main-content .post-thumb img { width: 88px; height: 60px; }
+  main#main-content .list-item .item-heading,
+  main#main-content .list-item .list-group-heading { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
 }

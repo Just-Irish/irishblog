@@ -2,18 +2,24 @@
   {{- $title := partial "title.html" . }}
   {{- $i18nTaxonomy := printf "taxonomies.%s" (lower $title) }}
   <h1>{{- i18n (lower $i18nTaxonomy) | default $title -}}</h1>
+  {{- partial "tag-filter.html" . -}}
   {{- .Content -}}
   {{- $pages := (.Paginate (.Pages.GroupByDate "2006") site.Params.rtwt.countPageItems) -}}
   {{- range $pages.PageGroups -}}
     <div class="list-group-key">{{- .Key -}}</div>
     {{- range .Pages -}}
-      <div class="list-group-heading">
-        <a href="{{- .RelPermalink -}}">{{- partial "title.html" . -}}</a>
-        <time class="dim" style="float: right;" datetime="2023-05-02T00:00:00Z">
-          {{- dateFormat (or .Site.Params.dateFormat "Jan 2") .Date -}}
-        </time>
+      <div class="list-item">
+        {{- partial "components/thumb.html" . -}}
+        <div class="list-item-body">
+          <div class="list-group-heading">
+            <a href="{{- .RelPermalink -}}">{{- partial "title.html" . -}}</a>
+            <time class="dim" style="float: right;" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{- dateFormat (or .Site.Params.dateFormat "Jan 2") .Date -}}
+            </time>
+          </div>
+          <div class="list-group-summary content-font">{{- partial "components/summary.html" . -}}</div>
+        </div>
       </div>
-      <div class="list-group-summary content-font">{{- partial "components/summary.html" . -}}</div>
     {{- end -}}
   {{- end -}}
   {{ template "_internal/pagination.html" . }}

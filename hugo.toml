@@ -7,7 +7,7 @@ theme = 'rusty-typewriter'
   description = "Musings of an Insignificant Lifetime Gamer"
 
 [params.author]
-  name = "Just_Irish / Sean R."
+  name = "Sean R."
   email = "justirish.insignificant@proton.me"
 
 [params.rtwt]
@@ -16,7 +16,7 @@ theme = 'rusty-typewriter'
   searchPath = 'search'
 
 [params.postfilter]
-tags = ['video-games', 'ramblings', 'apocalypse-ttrpg']
+tags = ['anecdotes', 'books', 'games', 'media', 'mods', 'reviews', 'tabletop', 'apocalypse-ttrpg']
 
 [params.rtwt.home]
   showBio = true
@@ -51,29 +51,24 @@ pageRef = '/posts'
 weight = 2
 
 [[menus.main]]
-name = 'Tags'
-pageRef = '/tags'
-weight = 3
-
-[[menus.main]]
 name = 'Media'
 pageRef = '/media'
-weight = 4
+weight = 3
 
 [[menus.main]]
 name = 'Mods'
 pageRef = '/mods'
-weight = 5
+weight = 4
 
 [[menus.main]]
 name = 'About'
 pageRef = '/about-me'
-weight = 6
+weight = 5
 
-# [[menus.main]]
-# name = 'Subscribe'
-# pageRef = '/newsletter'
-# weight = 7
+ [[menus.main]]
+ name = 'Subscribe'
+ pageRef = '/newsletter'
+ weight = 6
 
 # Build search index
 [outputFormats]
