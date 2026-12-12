@@ -11,8 +11,8 @@ author: "Sean R."
 # description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 summary: "A quick and dirty rundown of Mechwarrior 5: Clans after its intial release; not eloquent nor professional in the slightest."
 cover:
-  image: "/images/fw-drone-thumb.webp"
-  thumb: "/images/fw-drone-thumb.webp"
+  image: "/images/mw-header.webp"
+  thumb: "/images/mw-header.webp"
 ---
 
 ![](/images/mw-header.webp)
