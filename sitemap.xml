@@ -50,16 +50,13 @@
     <loc>https://www.insignificantgamer.blog/tags/random/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.insignificantgamer.blog/tags/anecdotes/</loc>
+    <lastmod>2025-12-09T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.insignificantgamer.blog/posts/are-new-developers-caught-in-the-crosshairs-of-todays-gamers/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.insignificantgamer.blog/tags/deep-thoughts/</loc>
-    <lastmod>2025-12-09T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.insignificantgamer.blog/tags/developers/</loc>
-    <lastmod>2025-12-09T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.insignificantgamer.blog/tags/video-games/</loc>
+    <loc>https://www.insignificantgamer.blog/tags/games/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.insignificantgamer.blog/tags/cartoon/</loc>
@@ -83,6 +80,9 @@
     <loc>https://www.insignificantgamer.blog/tags/tv/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://www.insignificantgamer.blog/tags/deep-thoughts/</loc>
+    <lastmod>2025-12-09T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.insignificantgamer.blog/posts/modernity-is-safe-but-very-boring/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
@@ -102,6 +102,9 @@
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.insignificantgamer.blog/tags/mechwarrior/</loc>
+    <lastmod>2025-12-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.insignificantgamer.blog/tags/video-games/</loc>
     <lastmod>2025-12-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.insignificantgamer.blog/tags/critique/</loc>
@@ -131,5 +134,7 @@
     <loc>https://www.insignificantgamer.blog/tabletop/</loc>
   </url><url>
     <loc>https://www.insignificantgamer.blog/categories/</loc>
+  </url><url>
+    <loc>https://www.insignificantgamer.blog/feeds/</loc>
   </url>
 </urlset>
