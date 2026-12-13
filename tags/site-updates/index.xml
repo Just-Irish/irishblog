@@ -16,9 +16,7 @@
       <pubDate>Wed, 10 Dec 2025 00:00:00 +0000</pubDate>
       <author>justirish.insignificant@proton.me (Sean R.)</author>
       <guid>https://www.insignificantgamer.blog/posts/my-website-migration/</guid>
-      <media:thumbnail url="https://www.insignificantgamer.blog/images/ji_logo_thumb.webp" />
-      <enclosure url="https://www.insignificantgamer.blog/images/ji_logo_thumb.webp" length="0" type="image/webp" />
-      <description>&lt;p&gt;&lt;img src=&#34;https://www.insignificantgamer.blog/images/ji_logo_thumb.webp&#34; alt=&#34;My Website Migration&#34;&gt;&lt;/p&gt;A simple explanation for my new wesite.</description>
+      <description>A simple explanation for my new wesite.</description>
     </item>
   </channel>
 </rss>
