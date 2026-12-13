@@ -30,7 +30,7 @@ tags = ['anecdotes', 'books', 'games', 'media', 'mods', 'photo-video', 'reviews'
 [params.rtwt.side.home]
   sidePaneSticky = false
   taxonomies = ['tags']
-  countTaxonomy = 20
+  countTaxonomy = 8
 
 [params.rtwt.side.single]
   sidePaneSticky = true

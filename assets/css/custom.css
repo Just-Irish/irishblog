@@ -168,3 +168,12 @@ main#main-content :not(pre) > code { overflow-wrap: anywhere; }
 /* float right lastmod date */
 .updated { float: right; }
 @media (max-width: 768px) { .updated { float: none; display: block; } }
+
+/* sidebar fits its content on desktop; the phone drawer is untouched */
+@media (min-width: 1129px) {
+  html body aside#side-pane {
+    height: auto;
+    max-height: calc(100vh - 60px);
+    align-self: flex-start;
+  }
+}
