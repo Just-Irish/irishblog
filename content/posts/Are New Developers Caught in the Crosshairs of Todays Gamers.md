@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "are-new-developers-caught-in-the-crosshairs-of-todays-gamers"
 draft: false
 featured: true
-tags: ["anecdotes", "games", "all-posts"]
-topics: ["anecdotes"]
+tags: ["anecdotes", "games"]
+# topics: ["anecdotes"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "Watching news about the developer Build a Rocket Boy about their apparently horrible game MindsEye got me wondering if us gamers have become too damn critical... No, no we haven't."
 cover:
   image: "/images/meye-header.webp"

@@ -5,14 +5,14 @@ lastmod: 2026-12-12
 slug: "my-website-migration"
 draft: false
 featured: true
-tags: ["site-updates", "all-posts"]
-topics: ["site-updates"]
+tags: ["site-updates"]
+# topics: ["site-updates"]
 author: "Sean R."
 # description: ""
 summary: "A simple explanation for my new wesite."
-cover:
-  image: "/images/ji_logo_thumb.webp"
-  thumb: "/images/ji_logo_thumb.webp"
+#cover:
+#  image: "/images/me/ji_logo_thumb.webp"
+#  thumb: "/images/me/ji_logo_thumb.webp"
 ---
 
 ![](/images/ji_cropped_ellipse_scaled.webp)

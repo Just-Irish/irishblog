@@ -1,13 +1,17 @@
 ---
 title: "About Me"
 date: 2025-11-22
+lastmod: 2026-12-12
 slug: "about-me"
 type: "blank"
 build:
   list: never
 ---
+<p style="text-align: center;">
+  <img src="/images/me/ji_cropped_ellipse-256px.webp" alt="" style="max-width: 100%; height: auto;">
+</p>
 
-# About Me
+# About Me 
 
 Hey, I'm Sean (or Just_Irish on the interwebs) and welcome to my humble little space in the absolute vastness that is the internet.
 
@@ -17,32 +21,34 @@ Ever since then, I've been gaming. Video games became my main passion and, throu
 
 In this little recessed corner that I can call my own, my aim is to write about video games, and potentially other topics like film and tabletop games, in a care-free manner. No deadlines, no politics, no people pleasing - simply very unprofessional no-bullshit reviews, general thoughts, and anecdotes from the mind of an everyday insignificant gamer.
 
-## What I Do
+---
 
-- Attempt to write about video games and my experiences with them
-- Create mods for games like [Vintage Story](https://www.vintagestory.at/) and [Avorion](https://store.steampowered.com/app/445220/Avorion/)
-- Dabble, tinker and Distrohop more than a person should
+## Current Projects
+- **This Blog:** I spend a lot of time building this blog when I should be spending that time writing for this blog. Hopefully I can change that as I am quite proud of what I have here.
 
-- **Current Projects:**
-    - Writing for the blog
-    - Vegging out
-    - Attempting to actually complete a video game
-    - LARPing a crappy prepper
+- **Modding:** I have a few ideas in the chamber for [Vintage Story](<https://www.vintagestory.at/>) mods and a couple I need to update.
+
+- **Completing Backlog:** I have so many games I've yet to touch and I desperately need to visit them. What kind of gamer doesn't at least complete their games?
     
+---
+
 ## My Setup
 
-- **OS:** Linux, [CachyOS](https://cachyos.org/) (Arch-based)
+**Operating System:** 
+- Linux, [CachyOS](https://cachyos.org/) (Arch-based)
 
-- **Computer Hardware:**
-    - CPU: [AMD Ryzen 9 5900X](https://www.amazon.com/dp/B08164VTWH)
-    - GPU: [Sapphire Pulse AMD Radeon RX 9070 XT](https://www.amazon.com/dp/B0DTHMPWFR)
-    - Motherboard: [Gigabyte x570 AORUS Elite](https://www.amazon.com/dp/B07SVRZGMX)
-    - RAM: [G.Skill Trident Z Neo Series 2x32GB](https://www.amazon.com/dp/B08MFMXVQL)
+**Computer Hardware:**
+- CPU: [AMD Ryzen 9 5900X](https://www.amazon.com/dp/B08164VTWH)
+- GPU: [Sapphire Pulse AMD Radeon RX 9070 XT](https://www.amazon.com/dp/B0DTHMPWFR)
+- Motherboard: [Gigabyte x570 AORUS Elite](https://www.amazon.com/dp/B07SVRZGMX)
+- RAM: [G.Skill Trident Z Neo Series 2x32GB](https://www.amazon.com/dp/B08MFMXVQL)
+
+---
 
 ## Website History
 
 The Insignificant Gamer is an independent publication launched in October 2024 by Sean R., also known by his online alias Just_Irish. This website started at [Ghost](https://ghost.org/) and later migrated to [Magic Pages](https://www.magicpages.co/) (a Ghost fork) to here, the open-source static website generator [Hugo](https://gohugo.io/)
 
-## Contact
+<!-- ## Contact
 
-Feel free to check out my work on [GitHub](https://github.com/Just-Irish) or subscribe via [RSS](/index.xml)!
+Feel free to check out my work on [GitHub](https://github.com/Just-Irish) or subscribe via [RSS](/index.xml)! -->

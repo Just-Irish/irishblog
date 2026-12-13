@@ -1,5 +1,6 @@
 /* Side-by-Side Layout for Mods Page */
 
+/* Font Section */
 :root:root {
   --font-family-main: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-family-content: var(--font-family-main);
@@ -7,6 +8,7 @@
 }
 code, pre, kbd, samp { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
 
+/* Mobile Navigation Menu */
 @media (max-width: 768px) {
   html body div#nav-menu {
     display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 2;
@@ -51,7 +53,7 @@ html:root[color-scheme^='light'] {
 html:root[color-scheme^='dark'] {
   --body-text-color: #e6eaed;
   --body-background-color: #16191c;
-  --primary-color: #d8ce60;
+  --primary-color: #44a3e7;
   --selection-color: #24566a;
 }
 
@@ -152,3 +154,17 @@ main#main-content .flat-list-item .list-item-body > small > p {
   main#main-content .list-item .item-heading,
   main#main-content .list-item .list-group-heading { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
 }
+
+/* icons inside headings */
+main#main-content :is(h1, h2, h3, h4) img {
+  height: 1.4em; width: auto; margin: 0; border-radius: 0; flex: none;
+}
+main#main-content :is(h1, h2, h3, h4):has(img) {
+  display: flex; align-items: center; gap: .5rem;
+}
+
+main#main-content :not(pre) > code { overflow-wrap: anywhere; }
+
+/* float right lastmod date */
+.updated { float: right; }
+@media (max-width: 768px) { .updated { float: none; display: block; } }

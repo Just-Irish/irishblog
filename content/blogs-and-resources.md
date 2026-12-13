@@ -1,6 +1,7 @@
 ---
 title: "Blogs and Gaming Resources"
 date: 2025-11-22
+lastmod: 2026-12-12
 slug: "blogs-and-resources"
 type: "blank"
 build:

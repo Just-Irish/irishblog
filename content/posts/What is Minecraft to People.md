@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "what-is-minecraft-to-people"
 draft: false
 featured: false
-tags: ["anecdotes", "games", "minecraft", "all-posts"]
-topics: ["minecraft"]
+tags: ["anecdotes", "games", "minecraft"]
+# topics: ["minecraft"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "After revisiting Minecraft once again I had some thoughts about the growth and major changes that Minecraft had over the years that, in my opinion, were to the detriment to the game."
 cover:
   image: "/images/mc-header-thumb.webp"

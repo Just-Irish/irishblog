@@ -3,11 +3,21 @@
     {{- partial "components/breadcrumbs.html" . -}}
     <h1>{{- partial "title.html" . -}}</h1>
     {{- $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" -}}
-    {{- $dateHuman := .Date | time.Format ":date_long" -}}
+    {{- $dateHuman := .Date | time.Format ":date_medium" -}}
     <time class="dim" datetime="{{- $dateMachine -}}">{{- $dateHuman -}}</time>
+
+{{- /* <!-- Last Modified Date --> */ -}}
+    {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") -}}
+  <span class="dim updated">Updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_medium" }}</time></span>
+{{- end -}}
+
+{{- /* <!-- Display Author on Posts --> */ -}}
+    {{- /* <!--
+    Author byline (disabled; single-author site). To restore, remove the comment markers:
     {{- with (.Params.author | default site.Params.author.name) -}}
-      <span class="dim"> • By {{ . }}</span>
+    <span class="dim"> • By {{ . }}</span>
     {{- end -}}
+    --> */ -}}
     {{- partial "components/tags.html" . -}}
   </div>
   <section class="page-section">
@@ -15,7 +25,8 @@
      <p style="text-align: center; font-size: 0.9em; margin-top: 2em;">
        Liked this? Get new posts via <a href="{{ .Site.BaseURL }}index.xml">RSS</a> — no tracking, no ads.
      </p>
-  {{/* Add comments section */}}
+
+  {{/* <!-- Add comments section --> */}}
   <div class="comments-section" style="margin-top: 60px;">
     {{- partial "comments.html" . -}}
   </div>

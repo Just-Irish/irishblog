@@ -16,7 +16,7 @@ theme = 'rusty-typewriter'
   searchPath = 'search'
 
 [params.postfilter]
-tags = ['anecdotes', 'books', 'games', 'media', 'mods', 'photo-video', 'reviews', 'tabletop', 'apocalypse-ttrpg']
+tags = ['anecdotes', 'books', 'games', 'media', 'mods', 'photo-video', 'reviews', 'site-updates', 'tabletop', 'apocalypse-ttrpg']
 
 [params.rtwt.home]
   showBio = true
@@ -30,7 +30,7 @@ tags = ['anecdotes', 'books', 'games', 'media', 'mods', 'photo-video', 'reviews'
 [params.rtwt.side.home]
   sidePaneSticky = false
   taxonomies = ['tags']
-  countTaxonomy = 5
+  countTaxonomy = 20
 
 [params.rtwt.side.single]
   sidePaneSticky = true

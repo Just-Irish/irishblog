@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "out-of-time-or-just-getting-old"
 draft: false
 featured: false
-tags: ["anecdotes", "all-posts"]
-topics: ["anecdotes"]
+tags: ["anecdotes"]
+# topics: ["anecdotes"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "I briefly cover some thoughts of mine about hobbies and its association with aging."
 #cover:
 #  image: "/images/fw-drone-thumb.webp"

@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "final-space-a-rough-gem-in-a-sea-of-mediocrity"
 draft: false
 featured: false
-tags: ["media", "review", "final-space", "all-posts"]
-topics: ["review"]
+tags: ["media", "review", "final-space"]
+# topics: ["review"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "After finishing the series I had to come share my thoughts and criticisms of a fantastic show that I believe more people need to see."
 cover:
   image: "/images/fs-header.webp"

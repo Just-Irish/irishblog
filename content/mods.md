@@ -1,13 +1,12 @@
 ---
 title: "My Mods"
 date: 2025-11-22
+lastmod: 2026-12-12
 slug: "mods"
-type: "blank"
+type: "page"
 build:
   list: never
 ---
-
-# My Mods & Projects
 
 Here are a few of the mods and projects I've created or contributed to. Really these are just designs rather than actual coding to form a coherent modification to a game.
 
@@ -145,8 +144,8 @@ Here are a few of the mods and projects I've created or contributed to. Really t
 
 ## Other Projects
 
-More projects coming soon!
+More coming at some point!
 
 ---
 
-*All mods are open source. Feel free to contribute or report issues on GitHub.*
+*All my code mods are licensed under an MIT License, so feel free to make a fork, contribute or report issues on GitHub.*

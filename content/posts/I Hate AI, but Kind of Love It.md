@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "i-hate-ai-but-kind-of-love-it"
 draft: false
 featured: true
-tags: ["anecdotes", "all-posts"]
-topics: ["anecdotes"]
+tags: ["anecdotes"]
+# topics: ["anecdotes"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "I break down my love/hate relationship with AI and how people just suck."
 #cover:
 #  image: "/images/fw-drone-thumb.webp"

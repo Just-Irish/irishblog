@@ -5,10 +5,10 @@ lastmod: 2026-12-12
 slug: "before-you-buy-the-forever-winter"
 draft: false
 featured: false
-tags: ["games", "reviews", "all-posts", "the-forever-winter"]
-topics: ["reviews"]
+tags: ["games", "reviews", "the-forever-winter"]
+# topics: ["reviews"]
 author: "Sean R."
-# description: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
+# description: ""
 summary: "A quick and dirty rundown of The Forever Winter after its intial release into early access; not eloquent nor professional in the slightest."
 cover:
   image: "/images/fw-drone-thumb.webp"

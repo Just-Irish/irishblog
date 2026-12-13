@@ -1,6 +1,8 @@
 {{- $pages := .RegularPages -}}
 {{- if .IsHome -}}
   {{- $pages = where site.RegularPages "Section" "posts" -}}
+  {{- $ttrpg := where $pages "Params.tags" "intersect" (slice "apocalypse-ttrpg") -}}
+  {{- $pages = complement $ttrpg $pages -}}
 {{- end -}}
 {{- $limit := site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
